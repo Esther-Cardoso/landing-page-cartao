@@ -6,26 +6,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Devcard</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
 </head>
 
 <body>
-  <header>
-    <div class="logo">
-      <img src="assets/logo.svg" alt="logo devcard">
-    </div>
+  <header class="header">
+    <div class="navegacao">
+      <div class="logo">
+        <img src="assets/logo.svg" alt="logo devcard">
+      </div>
 
-    <nav>
-      <ul>
-        <li><a href="#">Soluções</a></li>
-        <li><a href="#">Setores</a></li>
-        <li><a href="#">Tarifa</a></li>
-        <li><a href="#">Sobre o devcard</a></li>
-      </ul>
-    </nav>
+      <nav>
+        <ul>
+          <li><a href="#">Soluções</a></li>
+          <li><a href="#">Setores</a></li>
+          <li><a href="#">Tarifa</a></li>
+          <li><a href="#">Sobre o devcard</a></li>
+        </ul>
+      </nav>
+    </div>
 
     <div class="conta">
       <a href="#">Entrar</a>
-      <a href="#">Criar conta gratuita</a>
+      <a href="#" class="btn-cta">Criar conta gratuita</a>
     </div>
   </header>
 
@@ -40,13 +45,17 @@
       </form>
 
       <div>
-        <p>2943 <span>Cartões entregues</span></p>
-        <p>R$1M+ <span>Transação concluída</span></p>
+        <p><span>2943</span> Cartões entregues</p>
+        <p><span>R$1M+</span> Transação concluída</p>
       </div>
     </section>
 
-    <div>
+    <div class="img-cartao">
       <img src="./assets/cartao.png" alt="Imagem de cartão">
+
+      <div>
+        <img src="./assets/bg.svg" alt="">
+      </div>
     </div>
   </main>
 </body>

@@ -2,4 +2,153 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: 'Plus Jakarta Sans', sans-serif;
 }
+
+img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+body {
+  height: 100vh;
+  width: 100%;
+  background: #fafafa;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 100px;
+  padding: 20px;
+}
+
+.header a {
+  text-decoration: none;
+  color: #181818;
+}
+
+.header .navegacao {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+}
+
+.header .navegacao ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.header .conta {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.header .conta a:nth-child(2) {
+  background: #181818;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+/* ================= main ================= */
+main {
+  max-width: 1200px;
+  margin: 10px auto;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+main section {
+  max-width: 538px;
+}
+
+main section h1 {
+  font-size: 3.625rem;
+  color: #181818;
+}
+
+main section p {
+  color: #52525b;
+  margin: 36px 0;
+}
+
+main section form input {
+  border: 1px solid #181818;
+  width: 476px;
+  border-radius: 10px;
+  font-size: 16px;
+  color: #181818;
+  padding: 20px;
+
+  position: absolute;
+}
+
+main section form button {
+  background: #181818;
+  color: #fff;
+  padding: 16px 0;
+  border-radius: 10px;
+  border: none;
+
+  width: 180px;
+
+  position: relative;
+  right: -290px;
+  bottom: -5px;
+  font-size: 1rem;
+}
+
+main section div {
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+main section div p {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 20ch;
+}
+
+main section div span {
+  font-size: 42px;
+  color: #181818;
+}
+
+main .img-cartao {
+  width: 766px;
+  position: relative;
+  /* background: yellowgreen; */
+}
+
+main .img-cartao div {
+  position: absolute;
+  top: -255px;
+  right: -300px;
+  /* object-fit: contain; */
+  z-index: -99;
+  /* background: red; */
+  /* opacity: 0.3; */
+}
+
+/* main .img-cartao {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  height: 100%;
+  width: 100%;
+  background: indianred;
+  z-index: -99;
+  height: 60%;
+} */
